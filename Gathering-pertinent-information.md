@@ -43,3 +43,13 @@ A gamepad, also known as a joypad, is held in both hands with thumbs and fingers
 A paddle is a controller that features a round wheel and one or more fire buttons. The wheel is typically used to control movement of the player or of an object along one axis of the video screen. Paddle controllers were the first analog controllers and they lost popularity when "paddle and ball" type games fell out of favor. A variation, the Atari driving controller, appeared on the Atari 2600. Designed specifically for the game Indy 500, it functioned almost identically in operation and design to the regular paddle controller. The exceptions were that its wheel could be continuously rotated in either direction, and that it was missing the extra paddle included on the previous model. Unlike a spinner, friction prevented the wheel from gaining momentum.
  https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Atari-2600-Paddle-Controller-FR.jpg/330px-Atari-2600-Paddle-Controller-FR.jpg
 
+ Youtube links:
+
+https://www.youtube.com/watch?v=qGkNbisIT08 Lego Gaming machine
+
+https://www.youtube.com/watch?v=NY7lQZMkGOE Lego gaming machine
+
+
+https://www.youtube.com/watch?v=yZ1XmdRJcus Pinball electromechanical system+
+
+https://youtu.be/auuYPqegdiU   Bouncing Ball
