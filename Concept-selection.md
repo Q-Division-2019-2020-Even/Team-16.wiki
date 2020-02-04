@@ -39,14 +39,14 @@ Design 1:
 |Aesthetically pleasing|Datum| |
 
 
-Design 1:
+Design 2:
 
 |Objectives|Score given|Justification|
 |-|-|-|
-|Interaction|Datum| |
-|Cost efficient|Datum| |
-|User-friendly|Datum| |
-|Entertainment|Datum| |
-|Aesthetically pleasing|Datum| |
+|Interaction|| |
+|Cost efficient|| |
+|User-friendly|| |
+|Entertainment|| |
+|Aesthetically pleasing|| |
 
 
