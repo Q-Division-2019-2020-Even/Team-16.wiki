@@ -13,11 +13,20 @@ Assigned weightage of stated objectives:
 
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |-|-|-|-|-|-|
-|Interaction|5|Datum|0|0|0|
-|Cost efficient|4|Datum|-|++|0|
-|User-friendly|5|Datum|-|+|+|
-|Entertainment|7|Datum|+|0|++|
-|Aesthetically pleasing|6|Datum|+|-|++|
-|+ Score| |0|13|13|31|
+|Interaction|5|0|0|0|Datum|
+|Cost efficient|4|0|-|++|Datum|
+|User-friendly|5|+|-|+|Datum|
+|Entertainment|7|++|+|0|Datum|
+|Aesthetically pleasing|6|++|+|-|Datum|
+|+ Score| |31|13|13|0|
 |-Score| |0|9|6|0|
-|Total| |
+|Total| |31|4|7|0|
+
+Hence best concept selected is Designn 4
+
+
+
+Justifications:
+
+Design 1:
+
