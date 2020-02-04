@@ -22,11 +22,31 @@ Assigned weightage of stated objectives:
 |-Score| |0|9|6|0|
 |Total| |31|4|7|0|
 
-Hence best concept selected is Designn 4
+Hence best concept selected is Design 4
 
 
 
 Justifications:
 
 Design 1:
+
+|Objectives|Score given|Justification|
+|-|-|-|
+|Interaction|Datum| |
+|Cost efficient|Datum| |
+|User-friendly|Datum| |
+|Entertainment|Datum| |
+|Aesthetically pleasing|Datum| |
+
+
+Design 1:
+
+|Objectives|Score given|Justification|
+|-|-|-|
+|Interaction|Datum| |
+|Cost efficient|Datum| |
+|User-friendly|Datum| |
+|Entertainment|Datum| |
+|Aesthetically pleasing|Datum| |
+
 
