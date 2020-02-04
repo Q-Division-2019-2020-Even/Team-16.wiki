@@ -22,7 +22,7 @@ Assigned weightage of stated objectives:
 |-Score| |0|9|6|0|
 |Total| |31|4|7|0|
 
-Hence best concept selected is Design 4
+Hence best concept selected is Design 1
 
 
 
@@ -32,21 +32,42 @@ Design 1:
 
 |Objectives|Score given|Justification|
 |-|-|-|
-|Interaction|Datum| |
-|Cost efficient|Datum| |
-|User-friendly|Datum| |
-|Entertainment|Datum| |
-|Aesthetically pleasing|Datum| |
+|Interaction|0|Interaction is same for all the designs |
+|Cost efficient|0|Its practically costs  average to all the designs |
+|User-friendly|5|Its very easy to handle and quite good with reception. |
+|Entertainment|14|The movements it does is actually quite entertaining along with the movements of the ball |
+|Aesthetically pleasing|12| Its very pleasing to the eyes of the users due its movements and structure.|
 
 
 Design 2:
 
 |Objectives|Score given|Justification|
 |-|-|-|
-|Interaction|| |
-|Cost efficient|| |
-|User-friendly|| |
-|Entertainment|| |
-|Aesthetically pleasing|| |
+|Interaction|0|Interaction is same for all the designs |
+|Cost efficient|-4| The design can more compared to other designs|
+|User-friendly|-5|It will be a little difficult to manoeuvre the ball |
+|Entertainment|7|It will be entertaining compared to design 4  |
+|Aesthetically pleasing|6|Its actually quite aesthetically pleasing |
+
+Design 3:
+
+|Objectives|Score given|Justification|
+|-|-|-|
+|Interaction|0|Interaction is same for all the designs |
+|Cost efficient|8| Its very simple and cost efficient|
+|User-friendly|5|It is very easy to move  the ball |
+|Entertainment|0|It will be as entertaining as design 4  |
+|Aesthetically pleasing|-6|Its not good as compared to design 4 |
+
+Design 4:
+
+
+|Objectives|Score given|Justification|
+|-|-|-|
+|Interaction|0|Datum |
+|Cost efficient|0|Datum|
+|User-friendly|0|Datum|
+|Entertainment|0|Datum |
+|Aesthetically pleasing|0|datum |
 
 
