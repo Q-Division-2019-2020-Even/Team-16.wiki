@@ -20,4 +20,4 @@ Assigned weightage of stated objectives:
 |Aesthetically pleasing|6|Datum|+|-|++|
 |+ Score| |0|13|13|31|
 |-Score| |0|9|6|0|
-|Total|
+|Total| |
