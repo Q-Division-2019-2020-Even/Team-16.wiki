@@ -64,9 +64,11 @@ CONSTRAINTS:
 4.The game should be completed in 4 to 5 minutes.
 
 
-Revised Problem Definition 1.2:
+**Revised Problem Definition 1.2:**
 
-"Design a gaming machine for people of age group 15 years old and above which should be interactive, user-friendly, cost efficient, entertaining and it has to be Aesthetically pleasing.".
+**"Design a gaming machine for people of age group 15 years old and above which should be interactive, user-friendly, cost efficient, entertaining and it has to be Aesthetically pleasing.".**
+
+
 
 List of functions:
 
