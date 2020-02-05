@@ -81,6 +81,7 @@ Design 2:
 
 Design 3:
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-16/blob/master/design%202.jpg)
+
 
 Design  4:
+https://github.com/Q-Division-2019-2020-Even/Team-16/blob/master/design%204.jpg
