@@ -47,10 +47,10 @@ A new shopping mall which has opened in Huballi is interested to have an innovat
 
 
 
-PROBLEM  DEFINATION:
+Revised Problem Definition 1.1:
 
+"Design a gaming machine for people of age group 15 years old and above which should be interactive, user-friendly, cost efficient, entertaining and it has to be Aesthetically pleasing. Cost of the machine should not exceed Rs 4000. Machine should not occupy more than 2 square feet of space
 
-A gaming machine that is interactive and affordable which is user friendly and aesthetically pleasing and entertaining whose cost should not exceed 4000 and the space occupied must not be more that 2 sq. feet which is rechargeable and the game should not exceed more than 4 or 5 minutes which should also have a indicator which indicates the start and end of the game and a buzzer and every command is to be from the user.
 
 CONSTRAINTS:
 
@@ -64,10 +64,9 @@ CONSTRAINTS:
 4.The game should be completed in 4 to 5 minutes.
 
 
-PROBLEM  DEFINATION:
+Revised Problem Definition 1.2:
 
-
-A gaming machine which should be semi automatic and affordable which is user friendly and aesthetically pleasing and entertaining as well, whose cost should not exceed 4000 and the space occupied must not be more that 2 sq. feet which is rechargeable and the game should not exceed more than 4 or 5 minutes which should also have a indicator which indicates the start and end of the game and a buzzer and every command is to be from the user.
+"Design a gaming machine for people of age group 15 years old and above which should be interactive, user-friendly, cost efficient, entertaining and it has to be Aesthetically pleasing.".
 
 List of functions:
 
