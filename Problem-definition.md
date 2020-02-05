@@ -30,7 +30,7 @@ A new shopping mall which has opened in Huballi is interested to have an innovat
 **PROBLEM  DEFINATION:**
 
 
-**A gaming machine that is interactive and affordable which is user friendly and aesthetically pleasing and entertaining whose cost should not exceed 4000 and the space occupied must not be more that 2 sq. feet which is rechargeable and the game should not exceed more than 4 or 5 minutes which should also have a indicator which indicates the start and end of the game and a buzzer and every command is to be from the user.**
+**A gaming machine which should be semi automatic and affordable which is user friendly and aesthetically pleasing and entertaining as well, whose cost should not exceed 4000 and the space occupied must not be more that 2 sq. feet which is rechargeable and the game should not exceed more than 4 or 5 minutes which should also have a indicator which indicates the start and end of the game and a buzzer and every command is to be from the user.**
 
 
  List of design objectives:
