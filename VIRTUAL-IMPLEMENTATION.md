@@ -24,7 +24,15 @@
 |11|L clamp|-|5 cm length(height) 2cm base 2mm thickness|2|
 |12|Sub shafts|-|4 cm|8|
 |13|Pyramids|MDF board|1.2 cm*0.6|8|
-
+|14|ball screw mechanism|foam sheet|20 inch*2inch|1|
+|15|slider|Foam sheet|4 cm*3cm*3cm|1|
+|16|dc motor coupler|-|1 cm length /6 mm-4mm diameter|1|
+|17|Pulley|-|1.5 cm diameter |1| 
+|18|Dc motor geared|-|60 rpm|2|
+|19|Pulley|-|1.6 cm diameter 2 cm length|1|
+|20|Shaft|-|20 inch length 4 mm diameter|1|
+|21|Binary link joint|-|7 cm length 4 mm thickness|1|
+|22|PVC pipe|5 cm length |
 
 
 
@@ -47,3 +55,6 @@
 
 
 FLOW CHART:
+
+
+![](https://github.com/Q-Division-2019-2020-Even/Team-16/blob/master/flow%20chart.jpg)
