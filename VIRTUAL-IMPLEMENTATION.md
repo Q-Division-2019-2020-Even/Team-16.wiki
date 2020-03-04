@@ -24,3 +24,26 @@
 |11|L clamp|-|5 cm length(height) 2cm base 2mm thickness|2|
 |12|Sub shafts|-|4 cm|8|
 |13|Pyramids|MDF board|1.2 cm*0.6|8|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+FLOW CHART:
