@@ -64,3 +64,4 @@ FLOW CHART:
 
 CIRCUIT:
 
+![](https://github.com/Q-Division-2019-2020-Even/Team-16/blob/master/circuit%40.JPG)
