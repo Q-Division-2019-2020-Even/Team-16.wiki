@@ -32,7 +32,7 @@
 |19|Pulley|-|1.6 cm diameter 2 cm length|1|
 |20|Shaft|-|20 inch length 4 mm diameter|1|
 |21|Binary link joint|-|7 cm length 4 mm thickness|1|
-|22|PVC pipe|5 cm length |
+|22|PVC pipe|-|5 cm length |1|
 
 
 
@@ -57,4 +57,3 @@
 FLOW CHART:
 
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-16/blob/master/flow%20chart.jpg)
