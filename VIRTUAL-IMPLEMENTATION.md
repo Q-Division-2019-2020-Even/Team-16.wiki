@@ -30,7 +30,7 @@
 |17|Pulley|-|1.5 cm diameter |1| 
 |18|Dc motor geared|-|60 rpm|2|
 |19|Pulley|-|1.6 cm diameter 2 cm length|1|
-|20|Shaft|-|20 inch length 4 mm diameter|1|
+|20|Level screw|-|20 inch length 4 mm diameter|1|
 |21|Binary link joint|-|7 cm length 4 mm thickness|1|
 |22|PVC pipe|-|5 cm length |1|
 
