@@ -65,3 +65,21 @@ FLOW CHART:
 CIRCUIT:
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-16/blob/master/circuit%40.JPG)
+
+
+
+FUNCTION SPECIFICATION:
+1.The revolving hurdle revolves clockwise and counter clockwise delaying for one second.
+2.The up and down hurdle works continuously with delaying for 2 seconds.
+3.The sensor  fixed below the revolving hurdle and sense the ball and the game stops.
+4.By ball screw mechanism and pulley mechanism the movement of ball can be controlled>
+5.For the winner announcement when the ball reaches end point the laser security alarm turns on and winner notification will be displayed using light beeping siren.
+6.The gaming machine is totally eco friendly ,portable for users.
+
+Motor sizing and Battery sizing:
+Mass of shaft=200 g
+Radius of shaft=0.75
+Coefficient of friction between aluminium and steel=  0.45
+Acceleration due to gravity=980 cm/s^2
+Factor of safety=1.5
+Force=0.2*980*0.45
