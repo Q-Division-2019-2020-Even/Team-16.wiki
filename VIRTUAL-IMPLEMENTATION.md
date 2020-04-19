@@ -69,6 +69,7 @@ CIRCUIT:
 
 
 FUNCTION SPECIFICATION:
+
 1.The revolving hurdle revolves clockwise and counter clockwise delaying for one second.
 2.The up and down hurdle works continuously with delaying for 2 seconds.
 3.The sensor  fixed below the revolving hurdle and sense the ball and the game stops.
@@ -79,7 +80,7 @@ FUNCTION SPECIFICATION:
 # Motor sizing.
 ### * Mass of the shaft(m) = 0.45kg
 ### * Radius of the shaft(r) = 0.8 cm
-### * Co efficient of friction between nylon rod and acrylic sheet = 0.45
+### * Co efficient of friction between nylon rod and foam sheet = 0.45
 ### * Factor of safety(f) = 1.5
 ### * Acceleration due to gravity = 9.8m/s^2 
 ### * FORCE(F) = W * 0.45
