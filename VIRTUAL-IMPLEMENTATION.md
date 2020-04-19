@@ -77,7 +77,7 @@ FUNCTION SPECIFICATION:
 6.The gaming machine is totally eco friendly ,portable for users.
 
 # Motor sizing.
-### * Mass of the shaft(m) = 90*10^-3 kg = 0.45
+### * Mass of the shaft(m) = 0.45kg
 ### * Radius of the shaft(r) = 0.8 cm
 ### * Co efficient of friction between nylon rod and acrylic sheet = 0.45
 ### * Factor of safety(f) = 1.5
