@@ -76,10 +76,32 @@ FUNCTION SPECIFICATION:
 5.For the winner announcement when the ball reaches end point the laser security alarm turns on and winner notification will be displayed using light beeping siren.
 6.The gaming machine is totally eco friendly ,portable for users.
 
-Motor sizing and Battery sizing:
-Mass of shaft=200 g
-Radius of shaft=0.75
-Coefficient of friction between aluminium and steel=  0.45
-Acceleration due to gravity=980 cm/s^2
-Factor of safety=1.5
-Force=0.2*980*0.45
+# Motor sizing.
+### * Mass of the shaft(m) = 90*10^-3 kg = 0.45
+### * Radius of the shaft(r) = 0.8 cm
+### * Co efficient of friction between nylon rod and acrylic sheet = 0.45
+### * Factor of safety(f) = 1.5
+### * Acceleration due to gravity = 9.8m/s^2 
+### * FORCE(F) = W * 0.45
+            = m * g * 0.06
+            = 0.45 * 9.8 * 0.45
+            = 1.9845N
+### * TORQUE = F * f * r
+             = 1.9845 * 1.5 * 0.8                                     
+             = 2.2325kg.cm
+
+
+# Baterry sizing.
+### Maximum current consumed by the dc motor = 300 mA.
+### Baterry capacity = (Maximum current consumption) * (No. of working hours)
+                     = (300)*(3)
+                     =900mAH.
+### We need 5 dc motors ,so (5)*(900)=4500mAH.
+
+## Torque is 2.2325kg.cm,so we need 60rpm dc motor.
+
+
+
+|Sl.no|Motor type|no.of motors|Torque in kg.cm|rpm|Current consumption|Voltage required|
+|-|-|-|-|-|-|-|
+|1|Dc motor|5|2.2325|60rpm|300mA|12v|
