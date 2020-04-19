@@ -80,7 +80,7 @@ FUNCTION SPECIFICATION:
 # Motor sizing.
 ### * Mass of the shaft(m) = 0.45kg
 ### * Radius of the shaft(r) = 0.8 cm
-### * Co efficient of friction between nylon rod and foam sheet = 0.45
+### * Co efficient of friction between steel and foam sheet = 0.45
 ### * Factor of safety(f) = 1.5
 ### * Acceleration due to gravity = 9.8m/s^2 
 ### * FORCE(F) = W * 0.45
