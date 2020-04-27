@@ -17,29 +17,29 @@
 ### if (digitalRead(9) == 1)
 {
   ### Serial.println(digitalRead(9));
- ###  pinMode(1,LOW);
- ###  pinMode(2,LOW);
- ###  pinMode(3,LOW);
- ###  pinMode(4,LOW);  
- ###  pinMode(5,HIGH);
- ###  pinMode(6,LOW);
- ###  pinMode(7,HIGH);
- ###  pinMode(8,LOW);
+ ###  digitalWrite(1,LOW);
+ ###  digitalWrite(2,LOW);
+ ###  digitalWrite(3,LOW);
+ ###  digitalWrite(4,LOW);  
+ ###  digitalWrite(5,HIGH);
+ ###  digitalWrite(6,LOW);
+ ###  digitalWrite(7,HIGH);
+ ###  digitalWrite(8,LOW);
  ###  delay(2000);
- ###  pinMode(5,LOW);
- ###  pinMode(6,LOW);
- ###  pinMode(7,LOW);
- ###  pinMode(8,LOW); 
+ ###  digitalWrite(5,LOW);
+ ###  digitalWrite(6,LOW);
+ ###  digitalWrite(7,LOW);
+ ###  digitalWrite(8,LOW); 
  ###  delay(2000);
- ###  pinMode(5,HIGH);
- ###  pinMode(6,LOW);
- ###  pinMode(7,HIGH);
- ###  pinMode(8,LOW);
+ ###  digitalWrite(5,HIGH);
+ ###  digitalWrite(6,LOW);
+ ###  digitalWrite(7,HIGH);
+ ###  digitalWrite(8,LOW);
  ###  delay(2000);
- ###  pinMode(5,LOW);
- ###  pinMode(6,LOW);
- ###  pinMode(7,LOW);
- ###  pinMode(8,LOW);
+ ### digitalWrite(5,LOW);
+ ###  digitalWrite(6,LOW);
+ ###  digitalWrite(7,LOW);
+ ###  digitalWrite(8,LOW);
   ### delay(2000);
   
     
@@ -47,23 +47,23 @@
 ### else
 {
   
- ###  pinMode(1,HIGH);
-  ### pinMode(2,LOW);
- ###  pinMode(3,HIGH);
- ###  pinMode(4,LOW);  
- ###  pinMode(5,LOW);
- ###  pinMode(6,LOW);
-  ### pinMode(7,LOW);
- ###  pinMode(8,LOW);
+ ###  digitalWrite(1,HIGH);
+  ### digitalWrite(2,LOW);
+ ###  digitalWrite(3,HIGH);
+ ###  digitalWrite(4,LOW);  
+ ###  digitalWrite(5,LOW);
+ ###  digitalWrite(6,LOW);
+  ### digitalWrite(7,LOW);
+ ###  digitalWrite(8,LOW);
  ###  delay(1000);
- ###  pinMode(1,LOW);
- ###  pinMode(2,HIGH);
- ###  pinMode(3,LOW);
- ###  pinMode(4,HIGH);  
- ###  pinMode(5,LOW);
- ###  pinMode(6,LOW);
-###   pinMode(7,LOW);
- ###  pinMode(8,LOW);
+ ###  digitalWrite(1,LOW);
+ ###  digitalWrite(2,HIGH);
+ ###  digitalWrite(3,LOW);
+ ###  digitalWrite(4,HIGH);  
+ ###  digitalWrite(5,LOW);
+ ###  digitalWrite(6,LOW);
+###   digitalWrite(7,LOW);
+ ###  digitalWrite(8,LOW);
  ###  delay(1000);
 
   
